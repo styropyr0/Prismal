@@ -11,6 +11,17 @@
 
 ---
 
+## Why Prismal?
+| Feature | NEON SIMD (CPU) | OpenGL ES (Prismal) |
+|---------|--------------------|----------------------|
+| Parallelism | Low (CPU cores) | High (GPU shaders) |
+| Blur performance | Weak | Strong |
+| Refraction | CPU‑heavy | Native GPU |
+| Dispersion | Very slow | Real‑time |
+| Battery | Worse | Better |
+| Widgets | Minimal | Rich set |
+| Suitability | Not for liquid glass | Ideal |
+
 ## High Performance Compose Successor - PrismalAGSL
 
 If you are working on a Jetpack Compose project, I recommend using the modern successor, [**PrismalAGSL**](https://github.com/styropyr0/PrismalAGSL).
